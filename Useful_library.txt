@@ -366,6 +366,7 @@ letta: just like mem0.  can be pip install.
 openhands SDK: code interpreter.
 textGrad: improve system prompt using like gradient descent.
 Auto-ontolohy-mcp: can connect to DB, text to SQL MCP.  Developed by Nvidia.
+utcp: alternative to MCP (you need to have tools already setup as separate API. cannot write tools as code like fastmcp)
 ********************************
 spacy, janome(see LLM/janome_example.py)
 fastembed=embedding library(alternative to huggingface)
