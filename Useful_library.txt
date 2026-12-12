@@ -438,6 +438,7 @@ memLayer:stores past conversation, currently only support openAI and local model
 langchain.store.memory: store memory in local.
 hiyal: another local persistent memory for short term memory.
 lanceDB: memory using vector DB RAG.
+reranking library: frashRank, fragEmbedding, rerankers, pyRate, can also use sentense_transformer.
 
 Embedding:
 litepali=it contains colpali/colqwen model that can embed image for RAG (see colqwen repo)
