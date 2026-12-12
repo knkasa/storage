@@ -436,7 +436,7 @@ mem0= memory in local. see LLM/mem0_example.py
 zep= memory in local using knowledge graph.
 memLayer:stores past conversation, currently only support openAI and local model.
 langchain.store.memory: store memory in local.
-hiyal: another local persistent memory for short term memory.
+hiyal: another local persistent memory for short term memory. can also tool callings.
 lanceDB: memory using vector DB RAG.
 reranking library: frashRank, fragEmbedding, rerankers, pyRate, can also use sentense_transformer.
 
