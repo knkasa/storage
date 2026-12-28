@@ -547,6 +547,7 @@ tabfm(Google model)
 Dagster 
 Prefect 
 temporal (good for LLM)
+dbos (good for LLM with human approval)
 
 88. FastHTML
 flask without HTML.  Let you create web app without HTML file.  
