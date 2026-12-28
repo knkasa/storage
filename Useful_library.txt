@@ -566,8 +566,9 @@ podman
 93. Excel file editor 
 openpyxl
 
-94. Setup queue job. use for LLM app. †**********
+94. Setup queue job. use for LLM app.**********
 celery (see celery_example.py)
+Huey (alternative to celery)
 
 95. alternative to json 
 TOON 
