@@ -620,6 +620,9 @@ like dynamiDB in local.
 110. pms 
 find markdown files stored locally using keyword and vector search.
 
+111.  csv_diff
+compare two CSV where rows are different.
+
 Interactive: Plotly, Bokeh,
 Map: Folium, Cartopy
 Web Dashboard: Dash
